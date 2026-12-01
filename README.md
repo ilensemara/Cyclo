@@ -4,7 +4,7 @@
 Aplikasi penjemputan rongsok dan sampah terpilah berbasis antrean pintar (*Smart Queue*) dari titik terjauh ke terdekat tanpa GPS *live* yang boros baterai.
 
 - **Repositori GitHub:** https://github.com/ilensemara/Cyclo
-- **Desain Figma:** `[(https://www.figma.com/design/vTqPfr2bz0cwlD1Huw4eXb/Pilahin?node-id=0-1&t=yp80d8tQP6ZwbkRZ-1)]`
+- **Desain Figma:** https://www.figma.com/design/vTqPfr2bz0cwlD1Huw4eXb/Pilahin?node-id=0-1&t=yp80d8tQP6ZwbkRZ-1
   
 ---
 
