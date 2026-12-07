@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-mint: #f3f8f4;
+  --color-mint-soft: #e6f4ec;
+  --color-forest: #156d3f;
+  --color-forest-dark: #0f4f2d;
+  --color-ink: #12261c;
+  --color-amber-soft: #fef3c7;
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--color-mint);
+  color: var(--color-ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
